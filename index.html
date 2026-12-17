@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google" content="notranslate" />
-  <title>Mulheres Virtuosas — Devocional Diário & Círculo de Oração</title>
+  <title>Mulheres Virtuosas — Devocional Diário &amp; Círculo de Oração</title>
 
   <!-- Fontes Vintage Elegantes via Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,60 +18,59 @@
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    // Configuração dos tokens visuais rosa estilo vintage no Tailwind
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            cream: '#FAF4EE',
-            paper: '#FFFDFB',
-            parchment: '#F4EBE3',
+            cream: "#FAF4EE",
+            paper: "#FFFDFB",
+            parchment: "#F4EBE3",
             blush: {
-              50: '#FDF7F7',
-              100: '#F7E9EB',
-              200: '#ECD2D6',
-              300: '#DEB3BA',
-              400: '#C98A95',
-              500: '#AD6572',
-              600: '#8F4A57',
-              700: '#713843',
-              800: '#552932',
+              50: "#FDF7F7",
+              100: "#F7E9EB",
+              200: "#ECD2D6",
+              300: "#DEB3BA",
+              400: "#C98A95",
+              500: "#AD6572",
+              600: "#8F4A57",
+              700: "#713843",
+              800: "#552932",
             },
             gold: {
-              100: '#F6EEDC',
-              200: '#EBDCBC',
-              300: '#DCC28B',
-              400: '#C4A05A',
-              500: '#A5803B',
-              600: '#83622A',
+              100: "#F6EEDC",
+              200: "#EBDCBC",
+              300: "#DCC28B",
+              400: "#C4A05A",
+              500: "#A5803B",
+              600: "#83622A",
             },
             sage: {
-              100: '#EAF1EC',
-              300: '#B9CEC0',
-              500: '#6C8A75',
-              700: '#496150',
+              100: "#EAF1EC",
+              300: "#B9CEC0",
+              500: "#6C8A75",
+              700: "#496150",
             },
             lavender: {
-              100: '#F2ECF5',
-              300: '#D3C1DC',
-              600: '#7E618D',
+              100: "#F2ECF5",
+              300: "#D3C1DC",
+              600: "#7E618D",
             },
             ink: {
-              DEFAULT: '#462F33',
-              soft: '#6A4D52',
-              muted: '#8D6E74',
+              DEFAULT: "#462F33",
+              soft: "#6A4D52",
+              muted: "#8D6E74",
             },
           },
           fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            editorial: ['"Lora"', 'Georgia', 'serif'],
-            script: ['"Pinyon Script"', 'cursive'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+            editorial: ['"Lora"', "Georgia", "serif"],
+            script: ['"Pinyon Script"', "cursive"],
+            sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
           },
           boxShadow: {
-            vintage: '0 10px 30px -12px rgba(143, 74, 87, 0.16), 0 2px 6px rgba(143, 74, 87, 0.06)',
-            card: '0 6px 20px -8px rgba(113, 56, 67, 0.12), 0 1px 3px rgba(113, 56, 67, 0.05)',
-            seal: '0 6px 16px -4px rgba(143, 74, 87, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35)',
+            vintage: "0 10px 30px -12px rgba(143, 74, 87, 0.16), 0 2px 6px rgba(143, 74, 87, 0.06)",
+            card: "0 6px 20px -8px rgba(113, 56, 67, 0.12), 0 1px 3px rgba(113, 56, 67, 0.05)",
+            seal: "0 6px 16px -4px rgba(143, 74, 87, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35)",
           },
         },
       },
@@ -82,7 +81,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js" defer></script>
 
   <style>
-    /* Textura sutil de papel vintage e auréolas rosadas suaves sem imagens externas */
     body {
       background-color: #FAF4EE;
       background-image:
@@ -96,7 +94,6 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* Moldura dupla vintage sutil para cartões editoriais */
     .vintage-frame {
       position: relative;
     }
@@ -109,7 +106,6 @@
       pointer-events: none;
     }
 
-    /* Ocultar barras de rolagem mantendo fluidez ao toque */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -118,21 +114,20 @@
       scrollbar-width: none;
     }
 
-    /* Animações delicadas */
     @keyframes fadeSlideUp {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
     .animate-fade-up {
-      animation: fadeSlideUp 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: fadeSlideUp 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     @keyframes modalSheet {
-      from { opacity: 0; transform: translateY(28px) scale(0.98); }
+      from { opacity: 0; transform: translateY(24px) scale(0.98); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
     .animate-modal {
-      animation: modalSheet 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation: modalSheet 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     @keyframes petalFloat {
@@ -154,12 +149,10 @@
       animation: softPulse 2.2s ease-in-out infinite;
     }
 
-    /* Espaço seguro inferior para celulares com gestos */
     .safe-bottom {
       padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
     }
 
-    /* Botão estilo selo de cera rosado */
     .btn-rose-seal {
       background: linear-gradient(135deg, #BC7481 0%, #8F4A57 100%);
     }
@@ -173,7 +166,7 @@
 </head>
 <body class="font-sans antialiased min-h-screen overflow-x-hidden selection:bg-blush-200 selection:text-blush-800">
 
-  <!-- Tela inicial delicada enquanto abre o devocional -->
+  <!-- Tela inicial delicada (exibida por 1,8s e fechada suavemente sem depender da rede) -->
   <div id="splashScreen" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-cream transition-opacity duration-500">
     <div class="animate-soft-pulse mb-4">
       <svg class="w-16 h-16 text-blush-500" viewBox="0 0 64 64" fill="none" aria-hidden="true">
@@ -189,13 +182,12 @@
     <p class="mt-2 font-serif italic text-base text-ink-muted tracking-wide">Preparando seu devocional...</p>
   </div>
 
-  <!-- Contêiner principal de notificações Toast -->
+  <!-- Notificações Toast -->
   <div id="toastContainer" class="fixed top-4 left-1/2 -translate-x-1/2 z-[110] flex flex-col items-center gap-2 w-[92%] max-w-sm pointer-events-none"></div>
 
   <!-- Cabeçalho fixo vintage -->
   <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-cream/90 border-b border-blush-200/80">
     <div class="w-full max-w-lg mx-auto px-4 py-2.5 flex items-center justify-between gap-2">
-      <!-- Marca e data atual -->
       <div class="flex items-center gap-2.5 min-w-0">
         <div class="w-10 h-10 rounded-full bg-blush-100 border border-gold-300/70 flex items-center justify-center shrink-0 shadow-sm">
           <svg class="w-6 h-6 text-blush-600" viewBox="0 0 32 32" fill="none" aria-hidden="true">
@@ -209,12 +201,11 @@
           <h1 class="font-script text-[1.65rem] leading-[0.95] text-blush-700 truncate">Mulheres Virtuosas</h1>
           <div class="flex items-center gap-1.5 mt-0.5">
             <span id="syncDot" class="inline-block w-1.5 h-1.5 rounded-full bg-gold-400"></span>
-            <p id="headerDateLabel" class="text-[11px] font-medium text-ink-muted truncate">Carregando...</p>
+            <p id="headerDateLabel" class="text-[11px] font-medium text-ink-muted truncate">Devocional Diário</p>
           </div>
         </div>
       </div>
 
-      <!-- Ações rápidas: Som suave e Perfil -->
       <div class="flex items-center gap-1.5 shrink-0">
         <button
           id="soundToggleBtn"
@@ -240,21 +231,19 @@
 
   <!-- Conteúdo principal -->
   <main class="w-full max-w-lg mx-auto px-3.5 sm:px-4 pt-3.5 pb-28">
-    <!-- Aviso sutil caso não conecte ao banco na nuvem -->
     <div id="demoBanner" class="hidden mb-3 rounded-2xl bg-gold-100/90 border border-gold-300/70 px-3.5 py-2.5 flex items-start gap-2.5 text-xs text-ink-soft">
       <svg class="w-4 h-4 text-gold-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <circle cx="12" cy="12" r="10" /><path d="M12 16v-4M12 8h.01" />
       </svg>
       <p id="demoBannerText" class="leading-relaxed">
-        Executando em <strong>modo local</strong> (sem conexão ativa com o banco na nuvem neste momento).
+        Executando em <strong>modo local</strong> (sem sincronização com a nuvem neste momento).
       </p>
     </div>
 
-    <!-- Container dinâmico das abas -->
     <section id="appView" class="space-y-4"></section>
   </main>
 
-  <!-- Navegação inferior fixa otimizada para celular -->
+  <!-- Navegação inferior fixa -->
   <nav
     aria-label="Navegação principal"
     class="fixed bottom-0 left-0 right-0 z-40 backdrop-blur-md bg-paper/95 border-t border-blush-200/90 shadow-[0_-6px_24px_-8px_rgba(143,74,87,0.14)] safe-bottom"
@@ -294,10 +283,10 @@
     </div>
   </nav>
 
-  <!-- Raiz para modais e folhas deslizantes -->
+  <!-- Raiz para modais -->
   <div id="modalRoot"></div>
 
-  <!-- Trava de segurança: nunca deixa o app preso na tela inicial -->
+  <!-- Trava leve de segurança caso algum trecho seja corrompido ao copiar -->
   <script>
     window.__mvBooted = false;
     window.__mvModuleError = "";
@@ -309,12 +298,7 @@
     setTimeout(function () {
       if (!window.__mvBooted) {
         var splash = document.getElementById("splashScreen");
-        if (splash) {
-          splash.style.opacity = "0";
-          setTimeout(function () {
-            if (splash.parentNode) splash.parentNode.removeChild(splash);
-          }, 450);
-        }
+        if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
         var view = document.getElementById("appView");
         if (view && !view.innerHTML.trim()) {
           var detail = window.__mvModuleError
@@ -324,43 +308,26 @@
             : "";
           view.innerHTML =
             "<div class='rounded-3xl bg-paper border border-blush-200 p-6 text-center shadow-card'>" +
-            "<p class='font-serif text-2xl font-bold text-blush-800'>Quase lá!</p>" +
-            "<p class='mt-2 text-sm text-ink-soft leading-relaxed'>O aplicativo demorou para carregar ou algum trecho do código foi alterado ao colar. Tente recarregar a página ou colar o código novamente sem tradução automática.</p>" +
+            "<p class='font-serif text-2xl font-bold text-blush-800'>Não foi possível abrir o código</p>" +
+            "<p class='mt-2 text-sm text-ink-soft leading-relaxed'>Algum trecho foi cortado ou alterado ao colar. Tente recarregar ou colar o código inteiro novamente.</p>" +
             detail +
             "<button type='button' onclick='location.reload()' class='mt-4 px-5 py-2.5 rounded-2xl btn-rose-seal text-white text-sm font-semibold'>Recarregar</button>" +
             "</div>";
         }
       }
-    }, 5000);
+    }, 6000);
   </script>
 
-  <!-- Lógica completa com Firebase Firestore em tempo real -->
+  <!-- Lógica completa do aplicativo (abre na hora + sincroniza Firebase em segundo plano) -->
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import {
-      getAuth,
-      signInAnonymously,
-      signInWithCustomToken,
-    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import {
-      getFirestore,
-      initializeFirestore,
-      doc,
-      getDoc,
-      setDoc,
-      updateDoc,
-      deleteDoc,
-      onSnapshot,
-      collection,
-      increment,
-      arrayUnion,
-      arrayRemove,
-    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+    // =========================================================================
+    // 1. CONFIGURAÇÃO E CONSTANTES
+    // =========================================================================
+    let initializeApp;
+    let getAuth, signInAnonymously, signInWithCustomToken;
+    let getFirestore, initializeFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc,
+      onSnapshot, collection, increment, arrayUnion, arrayRemove;
 
-    // =========================================================================
-    // 1. CONFIGURAÇÃO E UTILITÁRIOS GERAIS
-    // =========================================================================
-    // Configuração oficial do seu projeto Firebase (Mulheres Virtuosas)
     const DEFAULT_FIREBASE_CONFIG = {
       apiKey: "AIzaSyAXWtYpJ4xNQ6UaISy_xVkJcLTe94OJHSk",
       authDomain: "mulheres-virtuosas-1a640.firebaseapp.com",
@@ -371,6 +338,9 @@
       measurementId: "G-TK46Q3N639",
     };
 
+    const LOCAL_STORAGE_KEY = "mulheres_virtuosas_cache_v2";
+    const LOCAL_UID_KEY = "mulheres_virtuosas_uid_v2";
+
     const appId = typeof __app_id !== "undefined" ? __app_id : "mulheres-virtuosas-1a640";
     let firebaseConfig = DEFAULT_FIREBASE_CONFIG;
     try {
@@ -380,19 +350,10 @@
           : __firebase_config;
       }
     } catch (err) {
-      console.warn("Usando configuração principal do Firebase:", err);
+      console.warn("Usando configuração padrão do Firebase:", err);
       firebaseConfig = DEFAULT_FIREBASE_CONFIG;
     }
 
-    // Referências do Firebase
-    let app = null;
-    let auth = null;
-    let db = null;
-    let useFirestore = false;
-    let currentUser = null;
-    let activeUnsubscribes = [];
-
-    // Constantes temáticas
     const PRAYER_CATEGORIES = [
       "Todas",
       "Família",
@@ -428,44 +389,30 @@
       { id: "candle", label: "Luz" },
     ];
 
-    // Estado central da aplicação
-    const state = {
-      activeTab: "devotional",
-      selectedDevotionalId: null,
-      prayerFilter: "Todas",
-      savedFilter: "Todos",
-      savedSearch: "",
-      replyingToCommentId: null,
-      replyingToPrayerId: null,
-      creatorTab: "dashboard", // dashboard | publish | manage | settings | moderate
-      editingDevotionalId: null,
-      creatorUnlocked: false,
-      settings: {
-        creatorName: "Alaíde Gabrielle",
-        creatorTitle: "Curadora do Círculo",
-        welcomeMessage: "Que este cantinho seja um abraço de fé, serenidade e encorajamento para a sua caminhada.",
-        featuredDevotionalId: "dev-01",
-        creatorPin: "3110",
-        seeded: false,
-      },
-      profile: {
-        displayName: "Irmã em Cristo",
-        emblem: "rose",
-        soundEnabled: true,
-        isCreatorMode: false,
-      },
-      devotionals: [],
-      comments: [],
-      prayers: [],
-      savedVerses: [],
-      soundReady: false,
-      synth: null,
-      seedAttempted: false,
-      seedCompleted: false,
-    };
-
-    // Conteúdos originais (paráfrases inspiradoras livres + reflexões autorais)
     const INITIAL_DEVOTIONALS = [
       {
         id: "dev-01",
-     
+        title: "Vestida de Força e Serenidade",
+        theme: "Força & Fé",
+        dateLabel: "Devocional de Hoje",
+        verseRef: "Inspirado em Provérbios 31:25",
+        verseText: "Ela se reveste de coragem e dignidade, olhando para o amanhã com um sorriso sereno e confiante.",
+        body: "Existem manhãs em que o coração desperta carregado de perguntas, e as tarefas parecem maiores do que as nossas forças. É exatamente nesses instantes que somos convidadas a vestir uma força que não nasce da pressa, mas da certeza de que não caminhamos sozinhas.\n\nA verdadeira elegância de uma mulher virtuosa está na paz que ela cultiva por dentro. Mesmo quando o cenário ao redor é incerto, há uma firmeza silenciosa em confiar que cada estação traz aprendizado, cuidado e renovação.\n\nHoje, desacelere por alguns minutos antes de assumir todas as demandas. Respire fundo, entregue as preocupações em oração e permita-se encarar o futuro com esperança renovada.",
+        prayer: "Senhor, envolve minha mente e meu coração com a Tua paz. Reveste meus passos de sabedoria, mansidão e coragem para que eu enfrente este dia com serenidade e seja luz para quem estiver ao meu lado. Amém.",
+        actionStep: "Escolha uma preocupação que tem tirado sua paz hoje, escreva-a em um papel e entregue-a em oração, substituindo o medo por gratidão.",
+        authorName: "Alaíde Gabrielle",
+        authorId: "seed-creator",
+        amenCount: 18,
+        amenedBy: ["seed-1", "seed-2", "seed-3"],
+        likesCount: 14,
+        likedBy: ["seed-1", "seed-2"],
+        createdAt: Date.now() - 1000 * 60 * 60 * 5,
+      },
+      {
+        id: "dev-02",
+        title: "O Repouso que Renova a Alma",
+        theme: "Paz Interior",
+        dateLabel: "Ontem",
+        verseRef: "Inspirado em Salmos 23:1-3",
+        verseText: "Quando o coração descansa na certeza do cuidado divino, nada essencial falta; há águas tranquilas que refazem nossas forças.",
+        body: "Muitas vezes confundimos valor com esgotamento. Acreditamos que precisamos resolver tudo imediatamente, abraçar todas as causas e nunca parar para respirar. Contudo, até os jardins mais lindos precisam de pausas silenciosas para florescer novamente.\n\nA imagem do pastor que conduz o rebanho a águas tranquilas nos lembra que descansar também é um ato de fé. É declarar que o mundo continua cuidado enquanto fechamos os olhos para recarregar a
